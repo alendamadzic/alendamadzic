@@ -11,12 +11,12 @@ export const projects = [
     link: 'https://apps.apple.com/gb/app/adarga-panoptic/id6480463180',
   },
   {
-    title:'rondo.',
-    description: "Simple football game to test your ball knowledge.",
+    title: 'rondo.',
+    description: 'Simple football game to test your ball knowledge.',
     link: 'https://rondo.alen.world/',
   },
   {
-    title:'xi.',
+    title: 'xi.',
     description: "Can you remember the starting XI from today's randomly selected famous match?",
     link: 'https://xi.alen.world/',
   },
@@ -46,5 +46,10 @@ export const projects = [
     title: 'deskr.',
     description: 'Rank desk setups between 1-10 and get the products you love from them.',
     link: 'https://deskr.alen.world/',
+  },
+  {
+    title: 'checkout.',
+    description: 'Football 501. Countdown player apperances like a 501 dart checkout.',
+    link: 'https://checkout.alen.world/',
   },
 ];
