@@ -6,7 +6,7 @@ export default function WritingLayout({ children }: { children: React.ReactNode 
       <Link href="/" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
         ← Home
       </Link>
-      <article className="prose prose-neutral dark:prose-invert max-w-none">{children}</article>
+      <article className="typeset typeset-article max-w-[37em]">{children}</article>
     </div>
   );
 }

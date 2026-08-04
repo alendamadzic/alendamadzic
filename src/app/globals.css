@@ -1,8 +1,17 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-@plugin "@tailwindcss/typography";
+@import "./typeset.css";
 
 @custom-variant dark (&:is(.dark *));
+
+.typeset-article {
+  --typeset-font-body: var(--font-noto-serif);
+  --typeset-font-heading: var(--font-noto-serif);
+  --typeset-font-mono: var(--font-geist-mono);
+  --typeset-size: 14px;
+  --typeset-leading: 1.75;
+  --typeset-flow: 1.25em;
+}
 
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
