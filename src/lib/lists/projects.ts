@@ -6,11 +6,6 @@ export const projects = [
     link: 'https://cadence.alen.world/',
   },*/
   {
-    title: 'Adarga Panoptic',
-    description: 'Geopolitical perspectives using Generative AI',
-    link: 'https://apps.apple.com/gb/app/adarga-panoptic/id6480463180',
-  },
-  {
     title: 'rondo.',
     description: 'Simple football game to test your ball knowledge.',
     link: 'https://rondo.alen.world/',

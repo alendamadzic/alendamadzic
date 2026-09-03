@@ -8,17 +8,18 @@ export default function Home() {
     <>
       {/* Profile */}
       <section className="flex flex-col gap-4">
-        <h2 className="text-2xl font-semibold">
-          Alen here 👋 -- product person, <span className="line-through">amateur developer</span> vibe coder, failed
-          footballer
-        </h2>
+        <h2 className="text-2xl font-semibold">@alendamadzic 👋</h2>
         <p className="text-muted-foreground">
-          I design,{' '}
+          I'm a product manager currently working at Causeway where I'm putting frontier AI into the hands of the
+          construction industry.
+        </p>
+        <p className="text-muted-foreground">
+          My passion is to design,{' '}
           <Link href={connects.find((connect) => connect.name === 'GitHub')?.url ?? ''} className="underline">
             develop
           </Link>{' '}
-          and deliver awesome products. Building with user first design and leveraging AI to deliver scalable,
-          innovative solutions that address real-world challenges.
+          and deliver products that hide the technical complexities into natural feeling experiences. Along with some
+          fun stuff related to football and technology.
         </p>
         <p className="text-muted-foreground">
           Check out my{' '}
@@ -59,7 +60,7 @@ export default function Home() {
         </section>
       )}
 
-      {/* Reading List */}
+      {/* Reading List 
       <section className="flex flex-col gap-4">
         <h3 className="text-sm font-semibold text-muted-foreground">Reading</h3>
         <div className="flex flex-col gap-1 font-serif text-muted-foreground">
@@ -69,7 +70,7 @@ export default function Home() {
             </Link>
           ))}
         </div>
-      </section>
+      </section>*/}
 
       {/* Connect */}
       <section className="flex flex-col gap-4">
