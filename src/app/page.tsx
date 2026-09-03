@@ -1,7 +1,7 @@
 import { ArrowUpRightIcon } from 'lucide-react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
-import { articles, connects, projects, writing } from '@/lib/lists';
+import { connects, projects, writing } from '@/lib/lists';
 
 export default function Home() {
   return (
