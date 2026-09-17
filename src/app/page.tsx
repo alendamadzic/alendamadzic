@@ -8,10 +8,15 @@ export default function Home() {
     <>
       {/* Profile */}
       <section className="flex flex-col gap-4">
-        <h2 className="text-2xl font-semibold">@alendamadzic 👋</h2>
+        <Link href="https://www.threads.com/@alendamadzic">
+          <h2 className="text-2xl font-semibold">@alendamadzic 👋</h2>
+        </Link>
         <p className="text-muted-foreground">
-          I'm a product manager currently working at Causeway where I'm putting frontier AI into the hands of the
-          construction industry.
+          I'm a product manager currently working at{' '}
+          <Link href="https://www.causeway.com/" className="underline">
+            Causeway
+          </Link>{' '}
+          where I'm putting frontier AI into the hands of the construction industry.
         </p>
         <p className="text-muted-foreground">
           My passion is to design,{' '}
