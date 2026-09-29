@@ -38,11 +38,6 @@ export const projects = [
     link: 'https://github.com/alendamadzic/kicklight',
   },
   {
-    title: 'deskr.',
-    description: 'Rank desk setups between 1-10 and get the products you love from them.',
-    link: 'https://deskr.alen.world/',
-  },
-  {
     title: 'checkout.',
     description: 'Football 501. Countdown player apperances like a 501 dart checkout.',
     link: 'https://checkout.alen.world/',
