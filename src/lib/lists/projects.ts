@@ -33,7 +33,7 @@ export const projects = [
   },
   {
     title: 'cluck!',
-    description: 'Silly chicken based platformer!',
+    description: 'Silly chicken & sausage based clone of Crossy Road!',
     link: 'https://cluck.alen.world/',
   },
   {
