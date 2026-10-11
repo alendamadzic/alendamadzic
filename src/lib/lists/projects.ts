@@ -1,10 +1,10 @@
 export const projects = [
-  /*{
+  {
     title: 'cadence.',
     description:
       'Opinonated, AI-first, portfolio and project management based around the phase/stage gate methodology.',
     link: 'https://cadence.alen.world/',
-  },*/
+  },
   {
     title: 'rondo.',
     description: 'Simple football game to test your ball knowledge.',
@@ -16,9 +16,20 @@ export const projects = [
     link: 'https://xi.alen.world/',
   },
   {
+    title: 'checkout.',
+    description: 'Football 501. Countdown player apperances like a 501 dart checkout.',
+    link: 'https://checkout.alen.world/',
+  },
+  {
     title: 'squad number.',
     description: "Quickly find out a football player's squad number.",
     link: 'https://squadnumber.alen.world/',
+  },
+  {
+    title: 'kicklight.',
+    description:
+      'Have your Phillips Hue light strips reflect a stat, like possession, for the football (soccer) game you are watching.',
+    link: 'https://github.com/alendamadzic/kicklight',
   },
   {
     title: 'cluck!',
@@ -30,16 +41,5 @@ export const projects = [
     description:
       'See what UK service stations are on your car journey. My team are using service stations as sprint names.',
     link: 'https://service-stations.alen.world/',
-  },
-  {
-    title: 'kicklight.',
-    description:
-      'Have your Phillips Hue light strips reflect a stat, like possession, for the football (soccer) game you are watching.',
-    link: 'https://github.com/alendamadzic/kicklight',
-  },
-  {
-    title: 'checkout.',
-    description: 'Football 501. Countdown player apperances like a 501 dart checkout.',
-    link: 'https://checkout.alen.world/',
   },
 ];
