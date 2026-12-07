@@ -6,6 +6,11 @@ export interface Post {
 
 export const writing: Post[] = [
   {
+    title: 'The Listening Tour Is Overrated',
+    link: '/writing/the-listening-tour-is-overrated',
+    publishedDate: '7 Dec 2026',
+  },
+  {
     title: 'Things I Believe (in Product Management)',
     link: '/writing/things-i-believe-in-product-management',
     publishedDate: '29 Jun 2026',
