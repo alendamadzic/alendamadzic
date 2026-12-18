@@ -36,10 +36,4 @@ export const projects = [
     description: 'Silly chicken & sausage based clone of Crossy Road!',
     link: 'https://cluck.alen.world/',
   },
-  {
-    title: 'service stations.',
-    description:
-      'See what UK service stations are on your car journey. My team are using service stations as sprint names.',
-    link: 'https://service-stations.alen.world/',
-  },
 ];
