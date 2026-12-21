@@ -4,6 +4,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono, Noto_Serif } from 'next/font/google';
 import { ThemeProvider } from '@/components/theme-provider';
+import { site } from '@/lib/site';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -20,12 +21,21 @@ const notoSerif = Noto_Serif({
   subsets: ['latin'],
 });
 
-const defaultUrl = process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000';
-
 export const metadata: Metadata = {
-  metadataBase: new URL(defaultUrl),
-  title: 'Alen',
-  description: 'Product Person, rookie developer',
+  metadataBase: new URL(site.url),
+  title: site.name,
+  description: site.description,
+  alternates: {
+    canonical: '/',
+    types: { 'application/rss+xml': [{ url: '/feed.xml', title: `${site.author} · Writing` }] },
+  },
+  openGraph: {
+    type: 'website',
+    url: '/',
+    siteName: site.name,
+    locale: site.locale,
+  },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({
