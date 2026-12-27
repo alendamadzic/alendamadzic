@@ -13,6 +13,26 @@
   --typeset-flow: 1.25em;
 }
 
+/* Square bullets, matching the writing list on the homepage. */
+.typeset-article ul:not(.contains-task-list) {
+  /* An empty string, not none, so Safari still announces a list. */
+  list-style-type: "";
+}
+
+.typeset-article ul:not(.contains-task-list) > li {
+  position: relative;
+}
+
+.typeset-article ul:not(.contains-task-list) > li::before {
+  content: "";
+  position: absolute;
+  top: calc(0.5lh - 1px);
+  left: -12px;
+  width: 4px;
+  height: 4px;
+  background: var(--typeset-muted);
+}
+
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
