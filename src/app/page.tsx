@@ -55,13 +55,16 @@ export default function Home() {
       {writing.length > 0 && (
         <section className="flex flex-col gap-4">
           <h3 className="text-sm font-semibold text-muted-foreground">Writing</h3>
-          <div className="flex flex-col gap-1 font-serif text-muted-foreground">
+          <ul className="flex flex-col gap-1 pl-5 font-serif text-muted-foreground">
             {writing.map((post) => (
-              <Link key={post.link} href={post.link}>
-                {post.title}
-              </Link>
+              <li
+                key={post.link}
+                className="relative before:absolute before:top-[11px] before:-left-[18px] before:size-1 before:bg-current"
+              >
+                <Link href={post.link}>{post.title}</Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
       )}
 
